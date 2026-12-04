@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ujJOA/ZUTeo=",
+  "success": true,
+  "projectFilePath": "/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/Л3.csproj",
+  "expectedPackageFiles": [
+    "/home/arthuremirjanenko/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.11/microsoft.aspnetcore.app.ref.10.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

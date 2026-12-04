@@ -1,0 +1,14 @@
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.GeneratedMSBuildEditorConfig.editorconfig
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.AssemblyInfoInputs.cache
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.AssemblyInfo.cs
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.csproj.CoreCompileInputs.cache
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/bin/Debug/net10.0/Л3
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/bin/Debug/net10.0/Л3.deps.json
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/bin/Debug/net10.0/Л3.runtimeconfig.json
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/bin/Debug/net10.0/Л3.dll
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/bin/Debug/net10.0/Л3.pdb
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.dll
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/refint/Л3.dll
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.pdb
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/Л3.genruntimeconfig.cache
+/home/arthuremirjanenko/Documents/DIRECTORY/Оосновы Програмирования/Л3/obj/Debug/net10.0/ref/Л3.dll
