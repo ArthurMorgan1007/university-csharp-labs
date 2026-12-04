@@ -1,2 +1,3 @@
-# university-csharp-labs
-university-csharp-labs
+
+# Лабораторная работа №3 (C#)
+Выполнил: Л. Тимур
